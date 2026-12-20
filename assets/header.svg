@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="196" viewBox="0 0 960 196" role="img" aria-label="WatchExchangeAlerts">
+  <defs>
+    <clipPath id="wea-clip">
+      <rect x="0.5" y="0.5" width="959" height="195" rx="14"/>
+    </clipPath>
+    <pattern id="wea-grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="1" fill="#ffffff" fill-opacity="0.05"/>
+    </pattern>
+    <radialGradient id="wea-glow" cx="86%" cy="22%" r="44%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.075"/>
+      <stop offset="100%" stop-color="#0d0d0d" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="wea-bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#141414"/>
+      <stop offset="100%" stop-color="#0a0a0a"/>
+    </linearGradient>
+    <linearGradient id="wea-sheen" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <g clip-path="url(#wea-clip)">
+    <rect width="960" height="196" fill="url(#wea-bg)"/>
+    <rect width="960" height="196" fill="url(#wea-grid)"/>
+    <rect width="960" height="196" fill="url(#wea-glow)"/>
+    <line x1="0" y1="1" x2="960" y2="1" stroke="url(#wea-sheen)" stroke-width="1"/>
+
+    <g transform="translate(44, 30)">
+      <rect width="168" height="24" rx="12" fill="#171717" stroke="#2e2e2e" stroke-width="1"/>
+      <circle cx="14" cy="12" r="3" fill="#f2f2f2" fill-opacity="0.75"/>
+      <text x="25" y="15.5" font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', Menlo, Consolas, monospace" font-size="10" font-weight="600" letter-spacing="0.08em" fill="#d4d4d4">PYTHON · ZERO DEPS</text>
+    </g>
+
+    <text x="44" y="102" font-family="'Space Grotesk', Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="42" font-weight="700" letter-spacing="-0.03em" fill="#f2f2f2">WatchExchangeAlerts</text>
+    <text x="44" y="135" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="16" fill="#a3a3a3">Get a phone notification the moment someone posts the watch you want on r/Watchexchange.</text>
+
+    <line x1="44" y1="158" x2="916" y2="158" stroke="#ffffff" stroke-opacity="0.07" stroke-width="1"/>
+    <text x="44" y="179" font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', Menlo, Consolas, monospace" font-size="10.5" letter-spacing="0.06em" fill="#737373">NTFY · TELEGRAM · DISCORD · EMAIL</text>
+    <text x="916" y="179" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', Menlo, Consolas, monospace" font-size="10.5" letter-spacing="0.06em" fill="#525252">MIT LICENSE</text>
+  </g>
+
+  <rect x="0.5" y="0.5" width="959" height="195" rx="14" fill="none" stroke="#292929" stroke-width="1"/>
+</svg>
